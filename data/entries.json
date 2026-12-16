@@ -859,12 +859,13 @@
       "zh": "Surge XT，强大的开源合成器，做游戏音乐和音效。",
       "image": {
         "type": "original",
-        "src": "https://surge-synthesizer.github.io/images/hero_dark.png",
-        "source": "https://surge-synthesizer.github.io/",
+        "src": "https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp",
+        "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
-        "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "Pixel-inspected contact sheet: Surge XT actual dark synthesizer interface with oscillator/filter controls (includes award overlay)"
+        "display_status": "source_only",
+        "checked_on": "2026-12-16",
+        "provenance": "Official Surge XT page, dark interface screenshot. The previous GitHub Pages site redirects here.",
+        "review_note": "Link to the official page because a separate screenshot reuse license has not been verified."
       },
       "popularity": {
         "metric": "github_stars",
