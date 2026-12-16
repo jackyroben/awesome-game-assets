@@ -12,11 +12,11 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-07 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-16 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (107)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (108)
 - [UI、图标与 HUD](#ui图标与-hud) (25)
 - [贴图与材质](#贴图与材质) (17)
 - [音效与音频](#音效与音频) (27)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 92 项</summary>
+<summary>展开其余 93 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -158,6 +158,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>图片来源：项目 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多边形自然套装（树木、岩石、植被），FBX/OBJ/glTF；素材页仍写明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>图片来源：项目 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模块化地城墙、地板与道具，适合 3D 爬行游戏；素材页仍写明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>图片来源：项目 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用进游戏或成品；不可作为素材单独转售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 个已绑定的人形奇幻种族玩家模型，含配色变体，可搭配通用动画库。采用 QAL（可商用进成品，不可作为素材单独转售）。 |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>图片来源：项目 [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | 七套由 AI 辅助制作的法式角标（V/D/R）扑克牌，适用于纸牌游戏和教学原型。包含 413 种 PNG 和 SVG 图形、精灵图集及 JSON 数据。需署名并注明修改。 |
 
 </details>
 

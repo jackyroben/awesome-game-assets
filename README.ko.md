@@ -6,11 +6,11 @@
 
 자체 제작 일러스트: 시작은 나무 검 한 자루, 에셋은 전리품으로!
 
-**리소스 412개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
+**리소스 413개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
 
 ## 개발 목적에 맞는 에셋 찾기
 
-[2D 스프라이트·픽셀 아트·3D 모델 (107)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (25)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (17)](#텍스처와-머티리얼) · [효과음·게임 오디오 (27)](#효과음과-오디오) · [VFX·파티클·셰이더 (23)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (30)](#애니메이션과-모션-캡처)
+[2D 스프라이트·픽셀 아트·3D 모델 (108)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (25)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (17)](#텍스처와-머티리얼) · [효과음·게임 오디오 (27)](#효과음과-오디오) · [VFX·파티클·셰이더 (23)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (30)](#애니메이션과-모션-캡처)
 
 > ⚠️ 불법 복제, 크랙, 유료 에셋 재배포, 스타 조작, 악성 코드가 의심되는 저장소는 피해를 피할 수 있도록 [주의 목록](WARNING.md)에 따로 정리했습니다. 사용하지 마세요.
 
@@ -18,11 +18,11 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-16까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (107)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (108)
 - [UI·아이콘·HUD](#ui아이콘hud) (25)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (17)
 - [효과음과 오디오](#효과음과-오디오) (27)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 92개 펼치기</summary>
+<summary>나머지 93개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -164,6 +164,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 나무·바위·식생이 든 대형 로우폴리 자연 팩. FBX/OBJ/glTF. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D 던전 크롤러용 모듈형 벽·바닥·소품. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 리깅된 휴머노이드 판타지 종족 플레이어 모델 12개. 색 변형 포함, Universal Animation Library와 호환. QAL(완성 제품 상업 이용 가능, 에셋 단독 재판매 금지). |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>이미지 출처: 프로젝트 [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | 카드 게임과 교육용 프로토타입에 쓸 수 있는 프랑스식 표기(V/D/R)의 카드 덱 7종. AI의 도움으로 제작한 PNG 및 SVG 디자인 413개와 스프라이트 시트, JSON 아틀라스를 제공한다. 제작자와 변경 사항을 표시해야 한다. |
 
 </details>
 

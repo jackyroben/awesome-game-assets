@@ -6,11 +6,11 @@
 
 オリジナルイラスト：最初の剣を装備。素材のお宝をアンロック。
 
-**412 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
+**413 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
 
 ## 作りたいものから素材を探す
 
-[2Dスプライト・ピクセルアート・3Dモデル (107)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (23)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (30)](#アニメーションモーションキャプチャー)
+[2Dスプライト・ピクセルアート・3Dモデル (108)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (23)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (30)](#アニメーションモーションキャプチャー)
 
 > ⚠️ 海賊版、クラック、有料素材の無断再配布、スターの不正獲得、マルウェアが疑われるリポジトリは、回避のため [警告一覧（英語）](WARNING.md) に分けて掲載しています。利用しないでください。
 
@@ -18,11 +18,11 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-16 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (108)
 - [UI・アイコン・HUD](#uiアイコンhud) (25)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
 - [効果音・オーディオ](#効果音オーディオ) (27)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 93 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -164,6 +164,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>画像の出典： [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | カードゲームや教材の試作向けに、AI を活用して制作したフランス式表記（V/D/R）のトランプ 7 組。PNG と SVG の絵柄 413 点、スプライトシート、JSON アトラスを収録。作者の表示と変更点の明記が必要。 |
 
 </details>
 

@@ -12,11 +12,11 @@ A curated directory of game assets and tools with license notes, including restr
 
 **[Browse the asset tables](#3d-models--2d-sprites)** · [Contribute](../CONTRIBUTING.md)
 
-First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-07); sites without comparable data follow. This is not recent growth. [Ordering notes](discovery.md).
+First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-16); sites without comparable data follow. This is not recent growth. [Ordering notes](discovery.md).
 
 On phones, swipe tables sideways to compare projects, licenses and uses.
 
-- [3D Models & 2D Sprites](#3d-models--2d-sprites) (107)
+- [3D Models & 2D Sprites](#3d-models--2d-sprites) (108)
 - [UI, Icons & HUD](#ui-icons--hud) (25)
 - [Textures & Materials](#textures--materials) (17)
 - [Sound Effects & Audio](#sound-effects--audio) (27)
@@ -62,7 +62,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>image: project [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 pixel roguelike character sprites with gear and outfits. |
 
 <details>
-<summary>Show remaining 92 resources</summary>
+<summary>Show remaining 93 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -158,6 +158,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>image: project [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | Large low-poly nature set (trees, rocks, foliage) in FBX/OBJ/glTF; pack page still states CC0. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>image: project [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | Modular dungeon walls, floors and props for 3D crawlers; pack page still states CC0. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>image: project [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use in games/products; no standalone asset resale<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 rigged humanoid fantasy-race player models with colour variants, compatible with the Universal Animation Library. Released under QAL (commercial products OK, no standalone asset resale). |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>image: project [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>No comparable popularity data</sub> | Commercial use; credit required<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | Seven AI-assisted French-indexed decks (V/D/R) for card games and educational prototypes. Includes 413 PNG and SVG designs, sprite sheets and JSON atlases. Credit the creator and indicate changes. |
 
 </details>
 
