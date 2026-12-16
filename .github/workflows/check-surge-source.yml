@@ -1,0 +1,45 @@
+name: Validate migrated Surge XT preview
+on:
+  push:
+    branches: [check-surge-source-20261216]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: 2714c5a1505acb5cb297b338fa40b3d890d65ccf
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the official source and rebuild the catalogs
+        run: |
+          git rev-parse 'HEAD^{tree}'
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, urllib.request
+          p=Path("data/entries.json")
+          data=json.loads(p.read_text())
+          image=next(e for e in data["entries"] if e["id"]=="surge")["image"]
+          assert image["src"]=="https://surge-synthesizer.github.io/images/hero_dark.png"
+          source="https://surge-synth-team.org/surge-xt/"
+          src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp"
+          assert src.split("/")[-1] in urllib.request.urlopen(source,timeout=30).read().decode()
+          content=urllib.request.urlopen(src,timeout=30).read()
+          assert content[:4]==b"RIFF" and content[8:12]==b"WEBP"
+          image.update(src=src,source=source,display_status="source_only",checked_on="2026-12-16",provenance="Official Surge XT page, dark interface screenshot. The previous GitHub Pages site redirects here.",review_note="Link to the official page because a separate screenshot reuse license has not been verified.")
+          p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
+          PY
+          python3 tools/render_readme.py
+          git diff --stat
+          git diff -U0 -- data/entries.json README*.md docs/catalog*.md
+          git diff --name-only | while read f; do echo "BLOB $(git hash-object "$f") $f"; done
+          python3 tools/verify.py
+      - name: Link and license checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/check_links.py
